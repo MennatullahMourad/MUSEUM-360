@@ -141,11 +141,11 @@ Module notes: [detection](docs/detection/README.md) · [translation](docs/transl
 
 ## Team
 
-| Member | Contribution |
-|---|---|
-| Mennatullah Mourad | Museum system, detection & image processing |
-| Shimaa Mansour | Museum system, translation & linguistic analysis |
-| Mariam | Museum system, reading order & sequence recognition |
+| Member |
+|---|
+| Mennatullah Mourad |
+| Shimaa Mansour |
+| Mariam Ahmed |
 
 ## Credits
 
